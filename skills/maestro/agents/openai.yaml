@@ -1,0 +1,12 @@
+interface:
+  display_name: Maestro
+  short_description: "Atendimento e coordena\xE7\xE3o de projetos de marca"
+  default_prompt: "Use $maestro para organizar este pedido do cliente e encaminhar\
+    \ as pr\xF3ximas entregas."
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
