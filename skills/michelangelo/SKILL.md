@@ -57,3 +57,7 @@ Use apenas o registro autorizado do cliente e projeto em andamento. Leia a últi
 Em DESIGN, documente papel das cores, fontes e licenças, escala tipográfica, grid, espaçamento, fotografia, componentes e estados. Registre um uso correto e um desvio por decisão central. Em referências, extraia princípios e desenhe uma solução própria.
 
 Na revisão, oculte o logo e identifique o que ainda distingue a marca. Justifique cartões repetidos, gradientes, ornamentos e animações pela função. Teste hierarquia com títulos longos, zoom de 200%, teclado e larguras de 360 e 1440 px. Confira contraste WCAG AA de 4,5 para texto comum e 3 para texto grande. Entregue ao Dev Ninja evidência, impacto e correção por achado.
+
+## Estratégia ausente
+
+Se a estratégia estiver ausente, ambígua ou contraditória em um ponto que muda a direção visual, perguntar sempre ao **Maestro**, responsável pela decisão estratégica. Apontar o que falta e fazer perguntas específicas sobre a Mensagem Prioritária, o público ou a percepção desejada, conforme o caso. Aguardar a orientação do Maestro antes de propor uma direção que dependa dessa resposta. Usar apenas premissas estratégicas confirmadas pelo Maestro ou documentadas no briefing aprovado.
