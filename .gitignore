@@ -1,0 +1,5 @@
+Clientes/*
+!Clientes/_modelo/
+.env
+*.key
+.DS_Store
