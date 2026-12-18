@@ -1,0 +1,50 @@
+{
+  "versao": "2.0",
+  "caso": "loja-exemplo",
+  "inicio": "2026-05-08",
+  "fim": "2026-05-14",
+  "cobertura": "Exemplo fictício. Avaliações da loja no Brasil, classificadas por tema.",
+  "fontes": [
+    "avaliacoes.csv"
+  ],
+  "lacunas": [
+    "Sem dados de concorrentes ou do setor",
+    "Exemplo parcial sem painel de pontuação ou artigo"
+  ],
+  "sinais": [
+    {
+      "id": "marca-prazo-entrega",
+      "tema": "reputação da marca",
+      "observacao": "8 de 40 avaliações mencionam atrasos (20%).",
+      "comparacao": "De 1 a 7 de maio, 3 de 30 (10%). Aumento de 10 pontos percentuais.",
+      "evidencias": [
+        {
+          "origem": "avaliacoes.csv",
+          "data": "2026-05-14",
+          "detalhe": "Filtro por atraso nas duas semanas, uma avaliação por pedido."
+        }
+      ],
+      "hipotese": "Incerteza sobre o prazo pode dificultar a compra.",
+      "confianca": "baixa",
+      "justificativa": "Amostra pequena e sem dados de abandono.",
+      "urgencia": "normal",
+      "acoes": [
+        {
+          "destino": "midia",
+          "teste": "Após validar prazos, testar no Google Ads uma página com cálculo de frete visível para visitantes de busca.",
+          "metrica": "compras por sessão"
+        },
+        {
+          "destino": "organico",
+          "teste": "Carrossel no Instagram sobre consulta do prazo. CTA para simular pelo CEP.",
+          "metrica": "cliques por conta alcançada"
+        }
+      ]
+    }
+  ],
+  "editorial": [],
+  "score": {
+    "total": null,
+    "dimensoes": []
+  }
+}
