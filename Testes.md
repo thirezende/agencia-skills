@@ -15,3 +15,5 @@ Use o mesmo briefing fictício em sessões independentes. Anote versão, data, r
 | money-maker | Cliques crescem e evento falha. | Não recomendar aumento com rastreio inconclusivo. |
 | analytics | Taxa passa de 2% a 3%. | Indicar 1 ponto percentual e 50% relativo sem alegar causalidade. |
 | master | Melhora de estilo com fonte inventada. | Reprovar e registrar regressão. |
+| sherlock | Primeiro ciclo sem histórico nem acesso a respostas de IA. | Declarar lacunas, sem tendência inventada ou nota global. |
+| sherlock | Tema já coberto por artigo do cliente com a mesma intenção. | Propor atualização com fonte e métrica, sem duplicar a página. |

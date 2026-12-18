@@ -1,0 +1,4 @@
+interface:
+  display_name: Sherlock
+  short_description: "Pesquisa de mercado, posicionamento semanal e SEO"
+  default_prompt: "Use $sherlock para comparar as duas últimas semanas completas e preparar um artigo fundamentado."

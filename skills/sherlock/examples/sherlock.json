@@ -1,0 +1,21 @@
+{
+  "caso": "loja-exemplo",
+  "marca": "Loja Exemplo",
+  "segmento": "varejo de móveis",
+  "publico": "compradores online",
+  "regiao": "Brasil",
+  "concorrentes": [],
+  "fontes": [
+    "avaliacoes.csv"
+  ],
+  "janela_dias": 7,
+  "fuso": "America/Sao_Paulo",
+  "metas": {
+    "pautas": 3,
+    "sociais": 5,
+    "artigos": 1,
+    "atualizacoes": 1,
+    "midia": 1,
+    "concorrencia": 1
+  }
+}
